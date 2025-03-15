@@ -19,4 +19,4 @@ Das [MicroPico-Wiki](https://github.com/paulober/MicroPico/wiki/Getting-started)
 
 ## Nächste Schritte
 
-Siehe dir als nächstes die [Programmbibliothek](../Die-Programmbibliothek) an.
+Siehe dir als nächstes die [[Programmbibliothek|Die-Programmbibliothek]] an.
