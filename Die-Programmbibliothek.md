@@ -18,4 +18,23 @@
 4. **Softreset durchführen**:  
    Klicke in der unteren Leiste von VS Code auf **"Reset"**, um den Pico neu zu starten.  
 
-Nun bist du bereit um deinen eigenen Code in der `main.py` Datei zu schreiben und mit **"Run"** in der unteren Leiste auf dem Pico auszuführen.
+## Die Bibliothek benutzen  
+
+1. **`main.py` öffnen**  
+   Öffne die Datei `main.py` in VS Code.  
+2. **Inhalt ersetzen**  
+   Lösche den gesamten Inhalt und ersetze ihn mit folgendem Code:  
+
+   ```python
+   from Robi42Lib.robi42 import Robi42
+
+   robi = Robi42()
+   ```
+
+3. **Module des Roboters nutzen**  
+   Jetzt kannst du die verschiedenen Funktionen des Roboters aufrufen.  
+   Zum Beispiel kannst du alle LEDs einschalten mit:  
+
+   ```python
+   robi.leds.all.on()
+   ```
