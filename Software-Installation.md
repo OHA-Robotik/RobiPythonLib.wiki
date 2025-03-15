@@ -16,3 +16,7 @@ Folge dieser [Anleitung](https://www.raspberrypi.com/documentation/microcontroll
 ## Programme auf dem Pico ausführen  
 
 Das [MicroPico-Wiki](https://github.com/paulober/MicroPico/wiki/Getting-started) erklärt Schritt für Schritt, wie du Code auf dem Pico startest.  
+
+## Nächste Schritte
+
+Siehe dir als nächstes die [Programmbibliothek](../Die-Programmbibliothek) an.
