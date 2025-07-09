@@ -1,4 +1,5 @@
-Funktionierende Module:
+## Funktionierende Module
+
 - Knöpfe
 - IR Sensoren
 - LEDs
@@ -7,11 +8,13 @@ Funktionierende Module:
 - Poti
 - Spannungsmesser
 
-WIP Module:
+## WIP Module
+
 - BLE
 - Gyro
 
-Wegen Lasersensor-Bug nicht nutzbare Module:
+## Wegen Lasersensor-Bug nicht nutzbare Module
+
 - Gyro / Beschleunigungsensor
 - Lasersensor
 - LCD
