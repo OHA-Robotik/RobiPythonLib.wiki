@@ -1,6 +1,6 @@
 ## [Module](Module)
 
-**Funktionierende Module**
+### Funktionierende Module
 
 - [Knöpfe](../Knöpfe)
 - [IR-Sensoren](../IR‐Sensoren)
@@ -10,12 +10,12 @@
 - Poti
 - Spannungsmesser
 
-**WIP Module**
+### WIP Module
 
 - BLE
 - Gyro
 
-**Wegen Lasersensor-Bug nicht nutzbare Module**
+### Wegen Lasersensor-Bug nicht nutzbare Module
 
 - Gyro / Beschleunigungsensor
 - Lasersensor
