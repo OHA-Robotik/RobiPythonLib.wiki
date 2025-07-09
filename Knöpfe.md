@@ -29,8 +29,6 @@ Folgende Attribute stehen über die `Buttons`-Klasse zur Verfügung. Jedes davon
 * `left`: Die „Links“-Taste
 * `right`: Die „Rechts“-Taste
 
----
-
 ## Verwendung
 
 Den Zustand einer Taste kannst du mit `.value()` auf dem jeweiligen Attribut abfragen.
