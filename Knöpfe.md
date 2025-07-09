@@ -1,5 +1,3 @@
-# `Buttons`-Klasse
-
 Die `Buttons`-Klasse dient zur Initialisierung und Verwaltung der fünf Tasten (`Hoch`, `Runter`, `Mitte`, `Links`, `Rechts`) auf dem Board. Sie kapselt die Pin-Konfiguration und bietet eine einfache Schnittstelle, um den Zustand jeder Taste abzufragen.
 
 
