@@ -2,8 +2,8 @@
 
 ### Funktionierende Module
 
-- [Knöpfe](../Knöpfe)
-- [IR-Sensoren](../IR‐Sensoren)
+- [Knöpfe](Knöpfe)
+- [IR-Sensoren](IR‐Sensoren)
 - LEDs
 - Motoren
 - Piezo
